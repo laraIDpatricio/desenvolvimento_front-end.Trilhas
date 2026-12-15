@@ -4,8 +4,8 @@
     box-sizing: border-box;
 }
 body {
-    background-color: #8C7AB5; /* Cor de fundo da página */
-    color: #d9429d;            /* Cor do texto geral */
+    background-color: #8C7AB5; 
+    color: #d9429d;            
     font-family: 'Rosarivo', serif; 
     min-height: 100vh;
     display: flex;
@@ -30,11 +30,11 @@ body {
     gap: 16px;
 }
 .foto {
-    width: 150px;           /* Largura do círculo */
-    height: 150px;          /* Altura do círculo */
-    border-radius: 50%;     /* Deixa perfeitamente redondo */
-    overflow: hidden;       /* Corta o que passar do círculo */
-    border: 3px solid #ffffff; /* Borda branca estilizada (opcional) */
+    width: 200px 100px;          
+    height: 200px;          
+    border-radius: 50%;     
+    overflow: hidden;      
+    border: 3px solid #ffffff; 
     margin: 0 auto;r;
     overflow: hidden;
 }
